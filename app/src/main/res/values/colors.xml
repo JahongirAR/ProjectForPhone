@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 green tonal palette -->
+    <color name="colorPrimary">#386A20</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#D4E8C8</color>
+    <color name="colorOnPrimaryContainer">#10200A</color>
+
+    <color name="colorSecondary">#52634A</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#D5E4CA</color>
+    <color name="colorOnSecondaryContainer">#111F0D</color>
+
+    <color name="colorTertiary">#38665A</color>
+    <color name="colorOnTertiary">#FFFFFF</color>
+    <color name="colorTertiaryContainer">#BCEBDD</color>
+    <color name="colorOnTertiaryContainer">#002018</color>
+
+    <color name="colorError">#BA1A1A</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorErrorContainer">#FFDAD6</color>
+    <color name="colorOnErrorContainer">#410002</color>
+
+    <color name="colorBackground">#F7FAF3</color>
+    <color name="colorOnBackground">#191D17</color>
+    <color name="colorSurface">#F7FAF3</color>
+    <color name="colorOnSurface">#191D17</color>
+    <color name="colorSurfaceVariant">#E1E5DA</color>
+    <color name="colorOnSurfaceVariant">#43483F</color>
+    <color name="colorOutline">#73796E</color>
+    <color name="colorOutlineVariant">#C3C8BB</color>
+
+    <!-- 2048 green tonal tiles -->
+    <color name="tile_empty">#E1E5DA</color>
+    <color name="tile_2">#E8F2E2</color>
+    <color name="tile_4">#D5E8CA</color>
+    <color name="tile_8">#C0DFAE</color>
+    <color name="tile_16">#A9D18F</color>
+    <color name="tile_32">#8FC16F</color>
+    <color name="tile_64">#72AD50</color>
+    <color name="tile_128">#477B2C</color>
+    <color name="tile_256">#386A20</color>
+    <color name="tile_512">#2F5B1D</color>
+    <color name="tile_1024">#254F0F</color>
+    <color name="tile_2048">#1B370A</color>
+    <color name="tile_super">#10200A</color>
+
+    <color name="widget_bg">#F7FAF3</color>
+    <color name="widget_text">#191D17</color>
+    <color name="widget_stroke">#D4E8C8</color>
+</resources>

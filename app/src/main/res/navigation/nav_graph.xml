@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.projectforphone.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_game2048Fragment"
+            app:destination="@id/game2048Fragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_ticTacToeFragment"
+            app:destination="@id/ticTacToeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_fifteenPuzzleFragment"
+            app:destination="@id/fifteenPuzzleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/game2048Fragment"
+        android:name="com.example.projectforphone.Game2048Fragment"
+        android:label="2048"
+        tools:layout="@layout/fragment_game_2048" />
+
+    <fragment
+        android:id="@+id/ticTacToeFragment"
+        android:name="com.example.projectforphone.TicTacToeFragment"
+        android:label="Tic-Tac-Toe"
+        tools:layout="@layout/fragment_tic_tac_toe" />
+
+    <fragment
+        android:id="@+id/fifteenPuzzleFragment"
+        android:name="com.example.projectforphone.FifteenPuzzleFragment"
+        android:label="15 Puzzle"
+        tools:layout="@layout/fragment_fifteen_puzzle" />
+
+</navigation>

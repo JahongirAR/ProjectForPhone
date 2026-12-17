@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Mini-O\'yinlar Markazi</string>
+    <string name="title_home">Mini-O\'yinlar Markazi</string>
+
+    <!-- Game Titles & Descriptions -->
+    <string name="game_2048_title">2048 Jumboqi</string>
+    <string name="game_2048_desc">Plitkalarni suring va 2048 ga yating!</string>
+    <string name="game_tictactoe_title">X va O (Krestik-Nolik)</string>
+    <string name="game_tictactoe_desc">Do\'stingiz yoki AI Botiga qarshi o\'ynang</string>
+    <string name="game_fifteen_title">15 Jumboq</string>
+    <string name="game_fifteen_desc">Raqamli plitkalarni tartib bilan joylashtiring</string>
+
+    <!-- Stats & Labels -->
+    <string name="best_score">Eng yaxshi: %1$d</string>
+    <string name="score">BALL</string>
+    <string name="best_score_label">REKORD</string>
+    <string name="moves_label">YURISHLAR</string>
+    <string name="best_time">Eng yaxshi vaqt: %1$s</string>
+    <string name="moves">Yurishlar: %1$s</string>
+    <string name="time">Vaqt: %1$s</string>
+    <string name="time_initial">Vaqt: 00:00</string>
+    <string name="zero">0</string>
+    <string name="not_available">—</string>
+    <string name="fifteen_stats">%1$s | %2$s</string>
+    <string name="fifteen_stats_initial">Eng yaxshi vaqt: — | Yurishlar: —</string>
+    <string name="tictactoe_stats">X: %1$d | O: %2$d | Durang: %3$d</string>
+    <string name="tictactoe_stats_initial">X: 0 | O: 0 | Durang: 0</string>
+
+    <!-- Buttons & Dialogs -->
+    <string name="restart">Qaytadan</string>
+    <string name="undo">Ortga</string>
+    <string name="new_round">Yangi Raund</string>
+    <string name="reset_stats">Statistikani Tozalash</string>
+    <string name="reset_stats_confirm">Barcha o\'yin statistikalari va rekordlarini o\'chirib yuborishni xohlaysizmi?</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="ok">OK</string>
+    <string name="sound">Ovoz</string>
+    <string name="vibration">Vibratsiya</string>
+    <string name="turn_initial">Navbat: X</string>
+    <string name="x_wins_initial">X G\'alaba: 0</string>
+    <string name="o_wins_initial">O\' G\'alaba: 0</string>
+
+    <!-- Game Dialogs & UI -->
+    <string name="you_won">Siz Yutdingiz!</string>
+    <string name="you_won_message">Siz 2048 raqamiga yetdingiz! O\'yinni davom ettirasizmi?</string>
+    <string name="keep_playing">Davom etish</string>
+    <string name="game_over">O\'yin Tugadi</string>
+    <string name="game_over_message">Boshqa yurishlar qolmadi.</string>
+    <string name="home">Asosiy Menyu</string>
+    <string name="mode_2p">2 O\'yinchi</string>
+    <string name="mode_ai">AI Boti</string>
+    <string name="diff_easy">Oson</string>
+    <string name="diff_hard">Qiyin</string>
+    <string name="turn">Navbat: %1$s</string>
+    <string name="x_wins">X G\'alaba: %1$d</string>
+    <string name="o_wins">O\' G\'alaba: %1$d</string>
+    <string name="draw">Durrang!</string>
+    <string name="player_wins">O\'yinchi %1$s G\'alaba Qozondi!</string>
+    <string name="round_over">Raund Tugadi</string>
+    <string name="puzzle_solved">Jumboq Yechildi!</string>
+    <string name="puzzle_solved_message">Tabriklaymiz! Siz 15 jumboqni %1$d ta yurishda va %2$s vaqtda yechdingiz.</string>
+    <string name="play_again">Boshqatdan</string>
+    <string name="settings_shortcut">Sozlama</string>
+    <string name="widget_settings_title">Sozlamalar yorlig\'i</string>
+    <string name="settings_not_selected">Sozlama tanlanmagan</string>
+</resources>
